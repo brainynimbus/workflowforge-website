@@ -14,7 +14,6 @@ a { text-decoration:none; color:inherit; } button { cursor:pointer; font:inherit
 body { isolation:isolate; }
 .forge-atmosphere { position:fixed; inset:0; z-index:-1; overflow:hidden; pointer-events:none; background:radial-gradient(ellipse at 80% 78%, #6a301d3d, transparent 52%),linear-gradient(135deg,#121b2a,#080e18 65%); }
 .forge-glow { position:absolute; inset:-20%; background:radial-gradient(ellipse at 75% 70%,#d85a1829,transparent 37%),radial-gradient(ellipse at 32% 100%,#ffb54724,transparent 43%); animation:forge-breathe 12s ease-in-out infinite alternate; }
-.forge-grid { position:absolute; inset:0; opacity:.24; background-image:linear-gradient(#a9bbce12 1px,transparent 1px),linear-gradient(90deg,#a9bbce12 1px,transparent 1px); background-size:64px 64px; mask-image:linear-gradient(transparent,#000 60%,transparent); }
 .forge-sparks { position:absolute; inset:0; }
 .forge-sparks i { position:absolute; left:var(--x); bottom:-5%; width:var(--size); height:calc(var(--size)*2.5); border-radius:100%; background:#ffcb81; box-shadow:0 0 8px #ff8b32,0 0 15px #ff8b3270; opacity:0; animation:forge-spark var(--duration) var(--delay) linear infinite; }
 @keyframes forge-spark { 0% { transform:translate3d(0,0,0) rotate(-15deg); opacity:0; } 12% { opacity:.72; } 65% { opacity:.35; } 100% { transform:translate3d(var(--drift),-110vh,0) rotate(30deg); opacity:0; } }
